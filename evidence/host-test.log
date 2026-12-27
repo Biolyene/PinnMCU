@@ -1,0 +1,49 @@
+   Compiling pinnmcu v0.1.0 (<PROJECT>)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.79s
+     Running unittests src\lib.rs (target\x86_64-pc-windows-gnu\debug\deps\pinn_core-f4e960afea0c2370.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\x86_64-pc-windows-gnu\debug\deps\pinnmcu-04b1532b48f649d4.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (target\x86_64-pc-windows-gnu\debug\deps\pinnmcu-571d5bc483165fb3.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\jet_grad.rs (target\x86_64-pc-windows-gnu\debug\deps\jet_grad-52b3399fa17e0dc3.exe)
+
+running 5 tests
+test invalid_calls_preserve_model_and_state ... ok
+test optimizers_and_clipping_match_reference ... ok
+test forward_jet_matches_finite_differences ... ok
+test backward_jet_vjp_matches_finite_differences ... ok
+test all_pdes_and_trainable_modes_match_finite_differences ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pinn_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pinnmcu
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests pinnmcu
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,33 @@
+{
+  "target": "riscv32imafc-unknown-none-elf",
+  "sha256": "951df53bb8b06a1b941d7db0132ffd7ed38bb55af245311cf39c95d70b60d1f6",
+  "fp_mnemonics": {
+    "fclass.s": 63,
+    "fmv.w.x": 293,
+    "feq.s": 13,
+    "flt.s": 12,
+    "fsgnjn.s": 72,
+    "fle.s": 23,
+    "fmul.s": 383,
+    "fadd.s": 315,
+    "fcvt.wu.s": 6,
+    "c.flw": 110,
+    "c.fswsp": 110,
+    "fcvt.s.wu": 11,
+    "fdiv.s": 121,
+    "c.fsw": 59,
+    "fsgnj.s": 138,
+    "fsw": 55,
+    "flw": 44,
+    "fsub.s": 94,
+    "fsgnjx.s": 26,
+    "fcvt.s.w": 9,
+    "c.flwsp": 113,
+    "fmv.x.w": 70,
+    "fcvt.w.s": 3,
+    "fmax.s": 1,
+    "fmin.s": 1
+  },
+  "basic_fp_ops": 913,
+  "soft_symbols": []
+}

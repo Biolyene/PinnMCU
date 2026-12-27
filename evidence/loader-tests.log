@@ -1,0 +1,8 @@
+test_address_bounds (__main__.TestImage) ... ok
+test_overlap (__main__.TestImage) ... ok
+test_valid_and_swapped_abi (__main__.TestImage) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

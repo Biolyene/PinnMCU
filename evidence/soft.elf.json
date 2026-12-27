@@ -1,0 +1,12 @@
+{
+  "target": "riscv32imac-unknown-none-elf",
+  "sha256": "93d3ad2a2c6dffcb1aee24d7879780212469cccae51958e3484904f753981de0",
+  "fp_mnemonics": {},
+  "basic_fp_ops": 0,
+  "soft_symbols": [
+    "__addsf3",
+    "__divsf3",
+    "__mulsf3",
+    "__subsf3"
+  ]
+}

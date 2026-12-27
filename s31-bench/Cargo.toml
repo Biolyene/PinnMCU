@@ -1,0 +1,16 @@
+[workspace]
+
+[package]
+name = "s31-bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pinn-core = { path = "../crates/pinn-core" }
+libm = { version = "0.2", default-features = false }
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true
+codegen-units = 1

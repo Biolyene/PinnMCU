@@ -1,0 +1,24 @@
+{
+  "target": "riscv32imafc-unknown-none-elf",
+  "sha256": "951df53bb8b06a1b941d7db0132ffd7ed38bb55af245311cf39c95d70b60d1f6",
+  "entry": "0x2f004000",
+  "segments": [
+    [
+      "0x2f004000",
+      55368
+    ],
+    [
+      "0x2f011848",
+      7728
+    ]
+  ],
+  "esptool": "5.2.0",
+  "baud": 115200,
+  "chip": "ESP32-S31",
+  "chip_id": 32,
+  "matched_mac": true,
+  "matched_adapter": true,
+  "rom": true,
+  "wall_s": 406.7535358,
+  "completed": 3
+}
