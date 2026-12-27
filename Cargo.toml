@@ -1,0 +1,38 @@
+[workspace]
+members = ["crates/pinn-core", "crates/pinn-ffi"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["TEE YOKKY"]
+
+[package]
+name = "pinnmcu"
+description = "Physics-informed neural network training and inference for no_std microcontrollers"
+readme = "README.md"
+keywords = ["embedded", "pinn", "no-std", "autodiff", "microcontroller"]
+categories = ["embedded", "no-std", "science"]
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+pinn-core = { path = "crates/pinn-core" }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = "debuginfo"
+
+[profile.dev]
+panic = "abort"
+
+# MCU training favors compute throughput over minimum flash size.
+[profile.fast]
+inherits = "release"
+opt-level = 3

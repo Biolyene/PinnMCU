@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use PinnMCU in your research, please cite this software."
+type: software
+title: "PinnMCU: Physics-Informed Neural Networks for Microcontrollers"
+authors:
+  - family-names: "TEE"
+    given-names: "YOKKY"
+version: "0.1.0"
+license: MIT
+keywords:
+  - physics-informed neural networks
+  - embedded systems
+  - automatic differentiation
+  - on-device training
